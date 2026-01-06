@@ -1,0 +1,5 @@
+# Code Owners for Using-Claude-Code
+# These owners will be requested for review on all PRs
+
+# Global rule - owner must approve all changes
+* @ShayonX
