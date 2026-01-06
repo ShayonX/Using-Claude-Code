@@ -1,5 +1,11 @@
 # Claude Code for Microsoft Developers
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](https://www.microsoft.com/windows)
+[![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-0078D7.svg)](https://azure.microsoft.com/products/devops)
+[![Claude Code](https://img.shields.io/badge/Claude-Code-orange.svg)](https://claude.ai)
+
 > A practical guide to getting the most out of Claude Code in Windows and Microsoft environments.
 
 ---
