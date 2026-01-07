@@ -122,11 +122,32 @@ Claude Code provides built-in slash commands that streamline common workflows. T
 | Command | Description |
 |---------|-------------|
 | `/help` | Get help and see available commands |
+| `/model` | Switch between available Claude models |
 | `/clear` | Clear the current conversation |
 | `/resume` | Resume a previous session (useful after crashes or restarts) |
 | `/cost` | View token usage and cost for the current session |
 | `/compact` | Compress conversation context to free up space |
 | `/plugin` | Manage and install plugins |
+
+### Choosing the Right Model
+
+Use `/model` to switch between Claude models. At the time of writing (January 2025), **Claude Opus 4.5** is the recommended choice for complex development work.
+
+**Why Opus 4.5?**
+
+Claude Code acts as an orchestrator, spawning subagents to handle research, implementation, and validation tasks. Opus 4.5's advanced reasoning capabilities make it exceptionally effective at conducting this symphony of subagents:
+
+- **Task decomposition** — Breaking complex problems into well-scoped subtasks
+- **Subagent coordination** — Deciding what to delegate vs. handle directly
+- **Context management** — Knowing when to spawn a subagent to preserve main context
+- **Quality judgment** — Evaluating subagent outputs and course-correcting
+
+Think of it as the conductor of an orchestra—the better the conductor's understanding of the full score, the better the symphony. Opus 4.5's reasoning depth translates directly into more coherent, higher-quality autonomous workflows.
+
+**When to consider other models:**
+- Quick, simple tasks where speed matters more than depth
+- Cost-sensitive exploratory work
+- Tasks that don't require multi-step orchestration
 
 ### Plugins
 
@@ -420,6 +441,7 @@ Always use the `-NoProfile` flag when running PowerShell commands.
 | Task | Command |
 |------|---------|
 | See all commands | `/` |
+| Switch model | `/model` |
 | Resume after crash | `/resume` |
 | Check token usage | `/cost` |
 | Free up context | `/compact` |
