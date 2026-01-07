@@ -18,17 +18,41 @@ This guide covers best practices, Windows-specific considerations, and Microsoft
 
 ---
 
+## Official Resources
+
+> **Installation:** For the most up-to-date installation instructions, always refer to the [official documentation](https://code.claude.com/docs/en/quickstart).
+
+### Getting Started
+- [Quickstart Guide](https://code.claude.com/docs/en/quickstart) — Get up and running
+- [Product Overview](https://claude.com/product/claude-code) — What Claude Code offers
+- [GitHub Repository](https://github.com/anthropics/claude-code) — Source and releases
+
+### Documentation & Learning
+- [Official Documentation](https://code.claude.com/docs) — Complete reference
+- [Video Tutorials](https://www.youtube.com/playlist?list=PLf2m23nhTg1P5BsOHUOXyQz5RhfUSSVUi) — YouTube playlist
+
+### Best Practices & Engineering
+- [Claude Code Best Practices](https://www.anthropic.com/engineering/claude-code-best-practices) — Anthropic's official recommendations
+- [Sandboxing & Security](https://www.anthropic.com/engineering/claude-code-sandboxing) — How Claude Code stays safe
+
+### Research & Case Studies
+- [Impact on Software Development](https://www.anthropic.com/research/impact-software-development) — Research findings
+- [How Anthropic Teams Use Claude Code](https://claude.com/blog/how-anthropic-teams-use-claude-code) — Internal case study
+
+---
+
 ## Table of Contents
 
-1. [Best Practices](#best-practices)
-2. [The Right Mindset](#the-right-mindset)
-3. [Slash Commands & Plugins](#slash-commands--plugins)
-4. [For Windows Developers](#for-windows-developers)
-5. [Microsoft Ecosystem Integration](#microsoft-ecosystem-integration)
-6. [Advanced: Autonomous Workflows](#advanced-autonomous-workflows)
-7. [Customization & Extensibility](#customization--extensibility)
-8. [Quick Reference](#quick-reference)
-9. [Templates](#templates)
+1. [Official Resources](#official-resources)
+2. [Best Practices](#best-practices)
+3. [The Right Mindset](#the-right-mindset)
+4. [Slash Commands & Plugins](#slash-commands--plugins)
+5. [For Windows Developers](#for-windows-developers)
+6. [Microsoft Ecosystem Integration](#microsoft-ecosystem-integration)
+7. [Advanced: Autonomous Workflows](#advanced-autonomous-workflows)
+8. [Customization & Extensibility](#customization--extensibility)
+9. [Quick Reference](#quick-reference)
+10. [Templates](#templates)
 
 ---
 
